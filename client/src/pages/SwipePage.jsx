@@ -93,7 +93,7 @@ function SwipePage() {
   return (
     <div className="swipe-page">
       <div className="swipe-container">
-        {currentMeal ? (
+        {currentMeal && (
           <div className="meal-card" style={{ transform: `translateX(${swipeDirection}px) rotate(${swipeDirection * 0.1}deg)` }}>
             <div className="meal-image-container">
               <img
